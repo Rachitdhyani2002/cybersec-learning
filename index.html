@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1220"><meta name="description" content="A structured cybersecurity and IT learning academy.">
+  <title>Cyber Academy — Learn. Practice. Defend.</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/"><span class="brand-mark">CA</span><span><b>CYBER ACADEMY</b><small>LEARN · PRACTICE · DEFEND</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="main-nav">
+      <a href="#/" data-nav="dashboard">▦ <span>Dashboard</span></a>
+      <a href="#/departments" data-nav="departments">▤ <span>Departments</span></a>
+      <a href="#/paths" data-nav="paths">⌁ <span>Learning paths</span></a>
+      <a href="#/commands" data-nav="commands">⌘ <span>Command library</span></a>
+      <a href="#/glossary" data-nav="glossary">◇ <span>Glossary</span></a>
+      <a href="#/bookmarks" data-nav="bookmarks">☆ <span>Bookmarks</span></a>
+    </nav>
+    <div class="side-label side-dept-label">DEPARTMENTS <span id="side-count"></span></div>
+    <div id="department-nav" class="department-nav"></div>
+    <div class="sidebar-foot"><span class="status-dot"></span> Your learning data stays on this device</div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="crumb" id="breadcrumb">Workspace <span>/</span> Dashboard</div>
+      <div class="top-actions"><span class="local-chip">● LOCAL LEARNING MODE</span><button class="avatar" title="Learner profile">L</button></div>
+    </header>
+    <section class="content" id="view" aria-live="polite"><div class="loading">Loading your academy…</div></section>
+    <footer class="footer">CYBER ACADEMY <span>·</span> Learn ethically. Practice safely. Verify everything.</footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js"></script>
+</body></html>

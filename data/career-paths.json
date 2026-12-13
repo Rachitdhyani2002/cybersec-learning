@@ -1,0 +1,86 @@
+[
+  {
+    "role": "IT Help Desk Engineer",
+    "knowledge": "Computer and IT fundamentals, Windows, basic networking, ticket handling, communication",
+    "exercises": "Ticket triage, password reset simulation, printer and DNS troubleshooting",
+    "project": "Create a documented support runbook and a sample ticket portfolio."
+  },
+  {
+    "role": "Technical Support Engineer",
+    "knowledge": "OS administration, networking, logs, application troubleshooting, customer communication",
+    "exercises": "Diagnose a localhost application issue and write an escalation note",
+    "project": "Build a reproducible troubleshooting knowledge base."
+  },
+  {
+    "role": "Desktop Support Engineer",
+    "knowledge": "Windows administration, hardware, drivers, endpoint security, identity basics",
+    "exercises": "Create a workstation onboarding checklist and troubleshoot a VM",
+    "project": "Document a secure endpoint build standard."
+  },
+  {
+    "role": "Network Support Engineer",
+    "knowledge": "TCP/IP, subnetting, DNS, DHCP, routing, switching, Wi-Fi",
+    "exercises": "Capture and explain DNS traffic in an isolated lab",
+    "project": "Build a small segmented virtual network and document packet flow."
+  },
+  {
+    "role": "System Administrator",
+    "knowledge": "Linux/Windows administration, scripting, backup, monitoring, identity",
+    "exercises": "Deploy a Linux service in a VM and configure log monitoring",
+    "project": "Create a configuration baseline and backup/restore demonstration."
+  },
+  {
+    "role": "Junior Network Engineer",
+    "knowledge": "Subnetting, VLANs, routing, firewall policy, packet analysis",
+    "exercises": "Design a small office network in a simulator",
+    "project": "Produce an IP plan, topology diagram and verification plan."
+  },
+  {
+    "role": "SOC Analyst L1",
+    "knowledge": "Security fundamentals, SIEM, Windows/Linux logs, alert triage, incident workflow",
+    "exercises": "Analyze a provided sample log set and write a triage report",
+    "project": "Build a home lab with simulated authentication events and detection notes."
+  },
+  {
+    "role": "Security Analyst",
+    "knowledge": "Risk, vulnerability management, endpoint security, monitoring, incident response",
+    "exercises": "Prioritize sample findings using business context",
+    "project": "Create a vulnerability remediation dashboard from synthetic data."
+  },
+  {
+    "role": "IAM Analyst",
+    "knowledge": "Authentication, MFA, SSO, RBAC, lifecycle, access reviews",
+    "exercises": "Design joiner-mover-leaver workflows for a fictional company",
+    "project": "Create an access review procedure and role matrix."
+  },
+  {
+    "role": "PAM Analyst",
+    "knowledge": "Privileged account inventory, vaults, session controls, rotation, least privilege",
+    "exercises": "Create a privileged account inventory and control plan",
+    "project": "Document a PAM onboarding workflow for a lab service account."
+  },
+  {
+    "role": "Vulnerability Assessment Analyst",
+    "knowledge": "Asset inventory, scanning concepts, CVSS, validation, remediation",
+    "exercises": "Review a synthetic scan report and separate confirmed findings from false positives",
+    "project": "Build a risk-based remediation tracker."
+  },
+  {
+    "role": "Junior Penetration Tester",
+    "knowledge": "Networking, Linux, web security, testing methodology, reporting, ethics",
+    "exercises": "Complete an intentionally vulnerable local training lab with written authorization",
+    "project": "Write a professional penetration test report for a lab target."
+  },
+  {
+    "role": "Cloud Security Analyst",
+    "knowledge": "Cloud fundamentals, IAM, network controls, logging, key management",
+    "exercises": "Review a sample cloud policy for excessive permissions",
+    "project": "Create a cloud landing-zone security checklist."
+  },
+  {
+    "role": "Security Automation Engineer",
+    "knowledge": "Python, APIs, logs, SIEM/SOAR concepts, testing, secrets handling",
+    "exercises": "Build a local script that parses a sample log and flags a pattern",
+    "project": "Create a tested IOC enrichment workflow with approval gates."
+  }
+]

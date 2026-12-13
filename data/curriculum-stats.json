@@ -1,0 +1,11 @@
+{
+  "departments": 50,
+  "modules": 250,
+  "lessons": 1108,
+  "commands": 57,
+  "career_paths": 14,
+  "scenario_lessons": 10,
+  "duplicate_ids": 0,
+  "duplicate_titles_within_departments": 0,
+  "broken_prerequisites": 0
+}
